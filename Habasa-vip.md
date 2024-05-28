@@ -18,8 +18,8 @@ renewable subscription
 
  renewable subscription.
 -------------------------------------------
-🥈 Habsha Vip
-: 1000 𝗘𝗧𝗕/ 3 months 
+🥇 Habsha VVip
+: 2000 𝗘𝗧𝗕/ 3 months 
 
 renewable subscription
 -------------------------------------------
